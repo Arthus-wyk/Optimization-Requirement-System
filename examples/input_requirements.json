@@ -1,0 +1,28 @@
+[
+  {
+    "requirement_id": 1,
+    "source_file": "sample.docx",
+    "source_path": "sample.docx",
+    "chunk_index": 0,
+    "sentence_index": 0,
+    "element_type": "paragraph",
+    "page": null,
+    "section": "User Management",
+    "matched_keywords": ["user", "export"],
+    "keyword_count": 2,
+    "text": "系统应允许用户导出全部客户信息。"
+  },
+  {
+    "requirement_id": 2,
+    "source_file": "sample.docx",
+    "source_path": "sample.docx",
+    "chunk_index": 0,
+    "sentence_index": 1,
+    "element_type": "paragraph",
+    "page": null,
+    "section": "Upload",
+    "matched_keywords": ["upload"],
+    "keyword_count": 1,
+    "text": "系统支持上传合同附件。"
+  }
+]

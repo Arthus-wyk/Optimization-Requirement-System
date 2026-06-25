@@ -1,0 +1,483 @@
+[
+  {
+    "requirement_id": 1,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 2,
+    "sentence_index": 2,
+    "element_type": "narrative_text",
+    "page": 3,
+    "section": "1. INTRODUCTION",
+    "matched_keywords": [
+      "provides"
+    ],
+    "keyword_count": 1,
+    "text": "INTRODUCTION The Functional Requirements Specifications (FRS) report provides the detailed description of the functionalities required for the first version of the CCTNS."
+  },
+  {
+    "requirement_id": 2,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 2,
+    "sentence_index": 3,
+    "element_type": "narrative_text",
+    "page": 3,
+    "section": "1. INTRODUCTION",
+    "matched_keywords": [
+      "can",
+      "provides"
+    ],
+    "keyword_count": 2,
+    "text": "The key guiding principle behind the functional design of CCTNS V1.0 is to focus on the critical functionality that provides value to the police personnel at the cutting edge which in turn can improve the outcomes in the areas of 'Investigation of Crime' and 'Detection of Criminals'."
+  },
+  {
+    "requirement_id": 3,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 5,
+    "sentence_index": 1,
+    "element_type": "narrative_text",
+    "page": 4,
+    "section": "Registration",
+    "matched_keywords": [
+      "can",
+      "shall"
+    ],
+    "keyword_count": 2,
+    "text": "Registration Citizens can register their complaints with police and then based on the evidence, facts and following investigation, police shall take the complaint forward."
+  },
+  {
+    "requirement_id": 4,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 6,
+    "sentence_index": 2,
+    "element_type": "narrative_text",
+    "page": 4,
+    "section": "Investigation",
+    "matched_keywords": [
+      "facilitates"
+    ],
+    "keyword_count": 1,
+    "text": "The Investigation module of the CCTNS facilitates the investigation process and introduces operational efficiencies by automating most of the tasks that take place after initial entries are made during Registration."
+  },
+  {
+    "requirement_id": 5,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 8,
+    "sentence_index": 2,
+    "element_type": "narrative_text",
+    "page": 4,
+    "section": "Search",
+    "matched_keywords": [
+      "can"
+    ],
+    "keyword_count": 1,
+    "text": "Using the search functionality, police personnel can search for a particular person, type of crime, modus operandi, property etc."
+  },
+  {
+    "requirement_id": 6,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 9,
+    "sentence_index": 2,
+    "element_type": "narrative_text",
+    "page": 5,
+    "section": "Citizen Interface",
+    "matched_keywords": [
+      "can"
+    ],
+    "keyword_count": 1,
+    "text": "Citizens can use it as a tool to get information or acknowledgements from police."
+  },
+  {
+    "requirement_id": 7,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 9,
+    "sentence_index": 3,
+    "element_type": "narrative_text",
+    "page": 5,
+    "section": "Citizen Interface",
+    "matched_keywords": [
+      "can"
+    ],
+    "keyword_count": 1,
+    "text": "The police in turn can use it to respond to citizens with very little turnaround time."
+  },
+  {
+    "requirement_id": 8,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 10,
+    "sentence_index": 1,
+    "element_type": "narrative_text",
+    "page": 5,
+    "section": "Navigation",
+    "matched_keywords": [
+      "provides"
+    ],
+    "keyword_count": 1,
+    "text": "Navigation The Navigation module of the CCTNS provides role based landing pages which help in navigating through the CCTNS application."
+  },
+  {
+    "requirement_id": 9,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 11,
+    "sentence_index": 1,
+    "element_type": "narrative_text",
+    "page": 5,
+    "section": "Application Configuration",
+    "matched_keywords": [
+      "the application"
+    ],
+    "keyword_count": 1,
+    "text": "Application Configuration The Configuration module of the CCTNS helps keep the application configured according to the states' requirements in addition to keeping data elements/rules up to date."
+  },
+  {
+    "requirement_id": 10,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 11,
+    "sentence_index": 2,
+    "element_type": "narrative_text",
+    "page": 5,
+    "section": "Application Configuration",
+    "matched_keywords": [
+      "can"
+    ],
+    "keyword_count": 1,
+    "text": "With a proper configuration, information such as act and sections, state specific data, castes, tribes, property information etc. can be created updated and deleted."
+  },
+  {
+    "requirement_id": 11,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 12,
+    "sentence_index": 1,
+    "element_type": "table",
+    "page": 6,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "the application",
+      "the system"
+    ],
+    "keyword_count": 2,
+    "text": "The non-functional requirements specify the qualitative attributes such as user-friendliness and performance of the system that are critical for the increased user-acceptance of the application."
+  },
+  {
+    "requirement_id": 12,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 12,
+    "sentence_index": 3,
+    "element_type": "table",
+    "page": 6,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "provide",
+      "should",
+      "the application",
+      "the solution"
+    ],
+    "keyword_count": 4,
+    "text": "Help Module: The solution should provide detailed context-sensitive help material for all the possible actions and scenarios on all user interfaces in the application."
+  },
+  {
+    "requirement_id": 13,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 12,
+    "sentence_index": 5,
+    "element_type": "table",
+    "page": 6,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "should"
+    ],
+    "keyword_count": 1,
+    "text": "Help Module: The help should be accessible to the users both in the offline and online mode"
+  },
+  {
+    "requirement_id": 14,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 13,
+    "sentence_index": 2,
+    "element_type": "table",
+    "page": 6,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "provide",
+      "should",
+      "support",
+      "the application",
+      "the solution"
+    ],
+    "keyword_count": 5,
+    "text": "Support Module: The solution should provide an interface for the user to log any defects or enhancement requests on the application and track thereafter."
+  },
+  {
+    "requirement_id": 15,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 13,
+    "sentence_index": 4,
+    "element_type": "table",
+    "page": 6,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "should",
+      "support",
+      "the solution"
+    ],
+    "keyword_count": 3,
+    "text": "Support Module: The solution should send alerts (e.g., email, SMS) to the user if the user chooses to whenever any action has been taken on the alert."
+  },
+  {
+    "requirement_id": 16,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 13,
+    "sentence_index": 6,
+    "element_type": "table",
+    "page": 6,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "enable",
+      "should",
+      "support",
+      "the solution"
+    ],
+    "keyword_count": 4,
+    "text": "Support Module: The solution should enable the user to track the submitted defect or enhancement request."
+  },
+  {
+    "requirement_id": 17,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 13,
+    "sentence_index": 8,
+    "element_type": "table",
+    "page": 6,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "enable",
+      "should",
+      "support",
+      "the solution"
+    ],
+    "keyword_count": 4,
+    "text": "Support Module: The solution should enable the help-desk user to view the reports on the submitted defects or enhancement requests category-wise, status-wise, and age- wise."
+  },
+  {
+    "requirement_id": 18,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 13,
+    "sentence_index": 10,
+    "element_type": "table",
+    "page": 6,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "should",
+      "support",
+      "the application"
+    ],
+    "keyword_count": 3,
+    "text": "Support Module: The support solution should be accessible to the users both from within the application and also outside the application through a browser interface."
+  },
+  {
+    "requirement_id": 19,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 14,
+    "sentence_index": 2,
+    "element_type": "table",
+    "page": 6,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "the system"
+    ],
+    "keyword_count": 1,
+    "text": "Audit Module: An audit trail is a record of actions taken by either the user or the system triggers."
+  },
+  {
+    "requirement_id": 20,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 14,
+    "sentence_index": 3,
+    "element_type": "table",
+    "page": 6,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "the system"
+    ],
+    "keyword_count": 1,
+    "text": "This includes actions taken by users or Administrators, or actions initiated automatically by the system as a result of system parameters."
+  },
+  {
+    "requirement_id": 21,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 14,
+    "sentence_index": 4,
+    "element_type": "table",
+    "page": 6,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "must",
+      "the system"
+    ],
+    "keyword_count": 2,
+    "text": "The System must keep an unalterable audit trail capable of automatically capturing and storing information about: • All the actions (create/read/update/delete) that are taken upon the critical entities (case, suspect, property,…) in the system • The user initiating and or carrying out the action; • The date and time of the event."
+  },
+  {
+    "requirement_id": 22,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 15,
+    "sentence_index": 1,
+    "element_type": "table",
+    "page": 7,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "may"
+    ],
+    "keyword_count": 1,
+    "text": ", 1 = • Administrative parameters The word 'unalterable' is to mean that the audit trail data cannot be modified in any way or deleted by any user; it may be subject to re-department and copying to removable media if required, so long as its contents remain unchanged."
+  },
+  {
+    "requirement_id": 23,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 15,
+    "sentence_index": 3,
+    "element_type": "table",
+    "page": 7,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "must",
+      "the system"
+    ],
+    "keyword_count": 2,
+    "text": "1: Once the audit trail functionality has been activated, the System must track events without manual intervention, and store in the audit trail information about them."
+  },
+  {
+    "requirement_id": 24,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 15,
+    "sentence_index": 5,
+    "element_type": "table",
+    "page": 7,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "must",
+      "the system",
+      "will"
+    ],
+    "keyword_count": 3,
+    "text": "1: The System must maintain the audit trail for as long as required, which will be at least for the life of the case to which it refers."
+  },
+  {
+    "requirement_id": 25,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 15,
+    "sentence_index": 7,
+    "element_type": "table",
+    "page": 7,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "can",
+      "must",
+      "the system"
+    ],
+    "keyword_count": 3,
+    "text": "1: The System must ensure that audit trail data is available for inspection on request, so that a specific event can be identified and all related data made accessible, and that this can be achieved by authorised external personnel who have little or no familiarity with the system."
+  },
+  {
+    "requirement_id": 26,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 15,
+    "sentence_index": 9,
+    "element_type": "table",
+    "page": 7,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "must",
+      "the system"
+    ],
+    "keyword_count": 2,
+    "text": "1: The System must be able to export audit trails for specified cases (without affecting the audit trail stored by the System)."
+  },
+  {
+    "requirement_id": 27,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 15,
+    "sentence_index": 10,
+    "element_type": "table",
+    "page": 7,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "can"
+    ],
+    "keyword_count": 1,
+    "text": "This functionality can be used by external auditors who wish to examine or analyse system activity."
+  },
+  {
+    "requirement_id": 28,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 15,
+    "sentence_index": 12,
+    "element_type": "table",
+    "page": 7,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "must",
+      "the system"
+    ],
+    "keyword_count": 2,
+    "text": "1: The System must be able to capture and store violations (i.e."
+  },
+  {
+    "requirement_id": 29,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 16,
+    "sentence_index": 1,
+    "element_type": "table",
+    "page": 7,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "can"
+    ],
+    "keyword_count": 1,
+    "text": "user's attempts to access a case to which he is denied access), and (where violations can validly be attempted) attempted violations, of access control mechanisms."
+  },
+  {
+    "requirement_id": 30,
+    "source_file": "0000 - cctns.pdf",
+    "source_path": "D:\\Python_Program\\doc_qa_api\\req\\0000 - cctns.pdf",
+    "chunk_index": 16,
+    "sentence_index": 3,
+    "element_type": "table",
+    "page": 7,
+    "section": "4. NON-FUNCTIONAL REQUIREMENTS",
+    "matched_keywords": [
+      "must",
+      "provide",
+      "the system"
+    ],
+    "keyword_count": 3,
+    "text": "1: The System must at a minimum be able to provide reports for actions on cases organised: • By case; • By user; • In chronological sequence."
+  }
+
+]
