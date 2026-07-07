@@ -67,8 +67,6 @@ def ensure_json_array(
         if len(list_values) == 1:
             return [item for item in list_values[0] if isinstance(item, dict)]
 
-        if "requirement_id" in value:
-            return [value]
 
     raise ValueError(
         "Expected a JSON array of objects. "

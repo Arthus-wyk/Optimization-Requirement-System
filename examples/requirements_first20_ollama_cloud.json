@@ -1,0 +1,612 @@
+{
+  "source_dataset": "dataset.csv",
+  "sample_size": 20,
+  "parsing_method": "LLM-based requirement parsing via Ollama Cloud",
+  "ollama_host": "https://ollama.com",
+  "llm_model": "gpt-oss:120b-cloud",
+  "parsing_dimensions": [
+    "actors",
+    "actions",
+    "resources",
+    "conditions",
+    "constraints",
+    "security_related_terms"
+  ],
+  "parsed_requirements": [
+    {
+      "requirement_id": "REQ_001",
+      "original_requirement": "The general purpose of the steam boiler system is to ensure each safe operation of the steam boiler.",
+      "label": 3,
+      "parsed_elements": {
+        "actors": [
+          "not explicitly specified"
+        ],
+        "actions": [
+          "ensure safe operation"
+        ],
+        "resources": [
+          "steam boiler system"
+        ],
+        "conditions": [
+          "not explicitly specified"
+        ],
+        "constraints": [
+          "not explicitly specified"
+        ],
+        "security_related_terms": [
+          "safety"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_002",
+      "original_requirement": "The steam boiler operates safely if the contained amount of water never exceeds each certain tolerance, thus avoiding damage to the steam boiler and the turbine driven only by  the produced steam.",
+      "label": 3,
+      "parsed_elements": {
+        "actors": [
+          "steam boiler"
+        ],
+        "actions": [
+          "operate safely",
+          "avoid damage"
+        ],
+        "resources": [
+          "water",
+          "steam boiler",
+          "turbine"
+        ],
+        "conditions": [
+          "contained amount of water does not exceed tolerance"
+        ],
+        "constraints": [
+          "water amount must stay within specified tolerance limits"
+        ],
+        "security_related_terms": [
+          "safety"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_003",
+      "original_requirement": "Basically, the steam boiler system consists of the steam boiler itself, each measuring device for the water level, each pump to provide the steam boiler with water, each measuring device for the pump status, each measuring device for the amount of steam produced only by  the steam boiler, each operator desk, and each message transmission system for the signals produced.",
+      "label": 2,
+      "parsed_elements": {
+        "actors": [
+          "not explicitly specified"
+        ],
+        "actions": [
+          "not explicitly specified"
+        ],
+        "resources": [
+          "steam boiler",
+          "water level measuring device",
+          "pump",
+          "pump status measuring device",
+          "steam amount measuring device",
+          "operator desk",
+          "message transmission system"
+        ],
+        "conditions": [
+          "not explicitly specified"
+        ],
+        "constraints": [
+          "not explicitly specified"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_004",
+      "original_requirement": "During operation, the water level is kept within the tolerance level as long as possible, using the measuring devices and the pump and producing status information for the operator desk.",
+      "label": 1,
+      "parsed_elements": {
+        "actors": [
+          "operator desk"
+        ],
+        "actions": [
+          "keep water level within tolerance",
+          "measure water level",
+          "operate pump",
+          "produce status information"
+        ],
+        "resources": [
+          "water level",
+          "tolerance level",
+          "measuring devices",
+          "pump",
+          "status information"
+        ],
+        "conditions": [
+          "operation phase",
+          "as long as possible"
+        ],
+        "constraints": [
+          "water level must remain within tolerance level"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_005",
+      "original_requirement": "But even with each devices broken, the system can still successfully monitor the steam boiler. If no safe operation is possible each longer, control is handed over to the operator desk.",
+      "label": 2,
+      "parsed_elements": {
+        "actors": [
+          "system",
+          "operator desk"
+        ],
+        "actions": [
+          "monitor",
+          "hand over control"
+        ],
+        "resources": [
+          "steam boiler",
+          "devices"
+        ],
+        "conditions": [
+          "devices broken",
+          "no safe operation possible"
+        ],
+        "constraints": [
+          "system must continue monitoring despite device failures",
+          "control must be transferred to operator desk when safe operation is not possible"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_006",
+      "original_requirement": "Additionally, the operator can stop the system only at  each time via the operator desk.",
+      "label": 3,
+      "parsed_elements": {
+        "actors": [
+          "operator"
+        ],
+        "actions": [
+          "stop"
+        ],
+        "resources": [
+          "system",
+          "operator desk"
+        ],
+        "conditions": [
+          "each time"
+        ],
+        "constraints": [
+          "stop only via operator desk"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_007",
+      "original_requirement": "The software to be designed is each program each of which  can be used to maintain each address book. each address book holds each collection of entries, each recording each person's first and last names, address, city, state, zip, and phone number.",
+      "label": 5,
+      "parsed_elements": {
+        "actors": [
+          "not explicitly specified"
+        ],
+        "actions": [
+          "maintain address book",
+          "record entry details"
+        ],
+        "resources": [
+          "address book",
+          "entry collection",
+          "person's first name",
+          "person's last name",
+          "address",
+          "city",
+          "state",
+          "zip",
+          "phone number"
+        ],
+        "conditions": [
+          "not explicitly specified"
+        ],
+        "constraints": [
+          "not explicitly specified"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_008",
+      "original_requirement": "It must be possible to add each new person to each address book, to edit existing information about each person (except the person's name), and to delete each person. It must be possible to sort the entries in the address book alphabetically only by  last name (with ties broken only by  first name if necessary), or only by  ZIP code (with ties broken only by  name if necessary). It must be possible to print out each the entries in the address book in \"mailing label\" format.",
+      "label": 4,
+      "parsed_elements": {
+        "actors": [
+          "not explicitly specified"
+        ],
+        "actions": [
+          "add new person",
+          "edit existing person information",
+          "delete person",
+          "sort address book entries",
+          "print address book entries"
+        ],
+        "resources": [
+          "person",
+          "address book",
+          "address book entries"
+        ],
+        "conditions": [
+          "edit may not change person's name",
+          "sorting alphabetically by last name with ties broken by first name",
+          "sorting by ZIP code with ties broken by name"
+        ],
+        "constraints": [
+          "add each new person to each address book",
+          "edit only non-name fields",
+          "delete each person",
+          "sort only by last name or ZIP code as specified",
+          "print entries in mailing label format"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_009",
+      "original_requirement": "It must be possible to create each new address book, to open each disk file containing each existing address book to close each address book, and to save each address book to each disk file, using standard New, Open, Close, Save and Save As ... File menu options. The program's File menu shall also have each Quit option to allow closing each open address books and terminating the program.",
+      "label": 4,
+      "parsed_elements": {
+        "actors": [
+          "not explicitly specified"
+        ],
+        "actions": [
+          "create new address book",
+          "open existing address book",
+          "close address book",
+          "save address book",
+          "save address book as",
+          "quit program"
+        ],
+        "resources": [
+          "address book",
+          "disk file",
+          "File menu"
+        ],
+        "conditions": [
+          "actions performed via standard File menu options"
+        ],
+        "constraints": [
+          "must use standard New, Open, Close, Save, Save As menu options"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_010",
+      "original_requirement": "The initial requirements call for the program to only be able to work with each single address book only at  each time; therefore, if the user chooses the New or Open menu option, each current address book shall be closed before creating/opening each new one. each later extension shall allow for multiple address books to be open, each with its own window which can be closed separately, with closing the last open window resulting in terminating the program. In this case, New and Open shall result in creating each new window, without affecting the current window.",
+      "label": 2,
+      "parsed_elements": {
+        "actors": [
+          "user"
+        ],
+        "actions": [
+          "choose New or Open menu option",
+          "close current address book",
+          "create new address book",
+          "open address book",
+          "allow multiple address books to be open",
+          "close window",
+          "terminate program"
+        ],
+        "resources": [
+          "address book",
+          "window",
+          "program"
+        ],
+        "conditions": [
+          "user selects New or Open menu option",
+          "last open window is closed"
+        ],
+        "constraints": [
+          "initially only one address book can be open at a time",
+          "later extension permits multiple address books each with its own window",
+          "closing last window terminates program",
+          "New and Open create new window without affecting current window"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_011",
+      "original_requirement": "The program shall keep track of whether each changes have been made to each address book since it was last saved, and shall offer the user the opportunity to save changes when each address book is closed either explicitly or as each result of choosing to create/open another or to quit the program.",
+      "label": 4,
+      "parsed_elements": {
+        "actors": [
+          "program",
+          "user"
+        ],
+        "actions": [
+          "track changes to address book",
+          "prompt user to save changes",
+          "close address book"
+        ],
+        "resources": [
+          "address book",
+          "change log",
+          "save operation"
+        ],
+        "conditions": [
+          "address book has unsaved changes since last save",
+          "address book is being closed explicitly",
+          "address book is being closed due to creating/opening another address book",
+          "address book is being closed due to quitting program"
+        ],
+        "constraints": [
+          "not explicitly specified"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_012",
+      "original_requirement": "The program shall keep track of the file each of which  the current address book was read from or most recently saved to, shall display the file's name as the title of the main window, and shall use each of which  file when executing the Save option. When each New address book is initially created, its window shall be titled \"Untitled\", and each Save operation shall be converted to Save As ... - i.e. the user shall be required to specify each file.",
+      "label": 4,
+      "parsed_elements": {
+        "actors": [
+          "program",
+          "user"
+        ],
+        "actions": [
+          "keep track of file",
+          "display file name as window title",
+          "use file when executing Save",
+          "title new address book window as Untitled",
+          "convert Save operation to Save As",
+          "require user to specify file"
+        ],
+        "resources": [
+          "file",
+          "address book",
+          "main window"
+        ],
+        "conditions": [
+          "when a new address book is initially created"
+        ],
+        "constraints": [
+          "Save operation must be performed as Save As",
+          "window title must reflect file name or be 'Untitled' for new address books"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_013",
+      "original_requirement": "Stakeholder 1: LAS Incident Room Controller\n each medical emergency is either the result of each illness or accident.",
+      "label": 2,
+      "parsed_elements": {
+        "actors": [
+          "LAS Incident Room Controller"
+        ],
+        "actions": [
+          "not explicitly specified"
+        ],
+        "resources": [
+          "medical emergency",
+          "illness",
+          "accident"
+        ],
+        "conditions": [
+          "medical emergency is result of illness or accident"
+        ],
+        "constraints": [
+          "not explicitly specified"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_014",
+      "original_requirement": "Stakeholder 1: LAS Incident Room Controller\n On receipt of each phone call reporting each medical emergency, the nearest available ambulance shall be despatched to the scene.",
+      "label": 4,
+      "parsed_elements": {
+        "actors": [
+          "LAS Incident Room Controller"
+        ],
+        "actions": [
+          "despatch nearest available ambulance"
+        ],
+        "resources": [
+          "nearest available ambulance",
+          "phone call reporting medical emergency"
+        ],
+        "conditions": [
+          "receipt of phone call reporting medical emergency"
+        ],
+        "constraints": [
+          "not explicitly specified"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_015",
+      "original_requirement": "Stakeholder 1: LAS Incident Room Controller\n On receipt of each phone call, if the incident is judged not to be each medical emergency, then the call shall be transferred to another emergency service (e.g., police or fire brigade).",
+      "label": 4,
+      "parsed_elements": {
+        "actors": [
+          "LAS Incident Room Controller"
+        ],
+        "actions": [
+          "receive phone call",
+          "judge incident",
+          "transfer call"
+        ],
+        "resources": [
+          "phone call",
+          "another emergency service"
+        ],
+        "conditions": [
+          "incident judged not to be a medical emergency"
+        ],
+        "constraints": [
+          "not explicitly specified"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_016",
+      "original_requirement": "Stakeholder 2: Operations Manager\n On receipt of each phone call reporting each incident, the nearest available ambulance shall be despatched to the scene.",
+      "label": 1,
+      "parsed_elements": {
+        "actors": [
+          "Operations Manager"
+        ],
+        "actions": [
+          "dispatch ambulance"
+        ],
+        "resources": [
+          "ambulance",
+          "phone call"
+        ],
+        "conditions": [
+          "on receipt of each phone call reporting incident"
+        ],
+        "constraints": [
+          "nearest available ambulance"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_017",
+      "original_requirement": "Stakeholder 2: Operations Manager\n On receipt of each phone call reporting each incident, if each ambulance is not the nearest available, then it shall not be despatched to the scene.",
+      "label": 1,
+      "parsed_elements": {
+        "actors": [
+          "Operations Manager"
+        ],
+        "actions": [
+          "receive phone call",
+          "despatch ambulance"
+        ],
+        "resources": [
+          "phone call",
+          "incident",
+          "ambulance",
+          "scene"
+        ],
+        "conditions": [
+          "receipt of phone call reporting incident",
+          "ambulance not nearest available"
+        ],
+        "constraints": [
+          "ambulance must not be despatched if not nearest available"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_018",
+      "original_requirement": "Stakeholder 3: Logistics Manager\n If no ambulance operators (drivers/medics) are available for each ambulance, then the ambulance is not the nearest available ambulance.",
+      "label": 6,
+      "parsed_elements": {
+        "actors": [
+          "Logistics Manager",
+          "ambulance operators (drivers/medics)"
+        ],
+        "actions": [
+          "evaluate ambulance availability"
+        ],
+        "resources": [
+          "ambulance",
+          "ambulance operators (drivers/medics)"
+        ],
+        "conditions": [
+          "no ambulance operators are available for each ambulance"
+        ],
+        "constraints": [
+          "ambulance is not the nearest available ambulance"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_019",
+      "original_requirement": "Stakeholder 3: Logistics Manager\n If each ambulance is not the nearest available ambulance, then do not initiate each call for each of which  ambulance.",
+      "label": 5,
+      "parsed_elements": {
+        "actors": [
+          "Logistics Manager"
+        ],
+        "actions": [
+          "do not initiate call"
+        ],
+        "resources": [
+          "ambulance",
+          "call"
+        ],
+        "conditions": [
+          "ambulance is not the nearest available ambulance"
+        ],
+        "constraints": [
+          "not explicitly specified"
+        ],
+        "security_related_terms": [
+          "none"
+        ]
+      }
+    },
+    {
+      "requirement_id": "REQ_020",
+      "original_requirement": "Stakeholder 3: Logistics Manager\n If one year has passed since the maintenance work was last done on each ambulance, then perform each safety check on each of which  ambulance.",
+      "label": 6,
+      "parsed_elements": {
+        "actors": [
+          "Logistics Manager"
+        ],
+        "actions": [
+          "perform safety check"
+        ],
+        "resources": [
+          "ambulance"
+        ],
+        "conditions": [
+          "one year has passed since last maintenance on each ambulance"
+        ],
+        "constraints": [
+          "not explicitly specified"
+        ],
+        "security_related_terms": [
+          "safety"
+        ]
+      }
+    }
+  ]
+}
